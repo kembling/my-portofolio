@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kembling.github.io/sitemap.xml
+Sitemap: https://andrewkembo.site/sitemap.xml

@@ -2,7 +2,7 @@
 
 Personal portfolio of Andrew Kembo, Junior Software Developer & AI Engineer.
 
-Live site: https://kembling.github.io/
+Live site: https://andrewkembo.site/
 
 Built with plain HTML, CSS and JavaScript.
 
