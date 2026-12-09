@@ -18,12 +18,11 @@ const CONFIG = {
    --------------------------------------------------------- */
 const PROJECTS = [
   {
-    title: "Full-stack web app",
-    description: "A React frontend talking to a Node.js API, with data in PostgreSQL.",
-    tech: ["React", "Node.js", "PostgreSQL"],
-    soon: true,
-    live: "",
-    code: "",
+    title: "Calorie tracker with AI meal lookup",
+    description: "Log meals by quick add, by describing them in plain English, or with a photo. Gemini estimates the nutrition and you confirm it before it's saved. Daily goals, macros and a 90-day history chart.",
+    tech: ["Next.js", "React", "TypeScript", "SQLite", "Gemini API"],
+    live: "https://calories.andrewkembo.site/",
+    code: "https://github.com/kembling/run",
   },
   {
     title: "AI tool built with Claude",
