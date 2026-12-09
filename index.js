@@ -25,6 +25,13 @@ const PROJECTS = [
     code: "https://github.com/kembling/run",
   },
   {
+    title: "Activity finder",
+    description: "Suggests something to do when you're bored. Pick a type of activity and a number of people; the Express server fetches a matching idea from a public API with Axios and renders it with EJS. Dark and light themes.",
+    tech: ["Node.js", "Express", "Axios", "EJS", "CSS"],
+    live: "",
+    code: "https://github.com/kembling/api1",
+  },
+  {
     title: "AI tool built with Claude",
     description: "A small tool that uses Claude to automate a real everyday task.",
     tech: ["Claude", "JavaScript"],
