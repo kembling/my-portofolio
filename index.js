@@ -45,14 +45,6 @@ const PROJECTS = [
     live: "",
     code: "https://github.com/kembling/permant",
   },
-  {
-    title: "AI tool built with Claude",
-    description: "A small tool that uses Claude to automate a real everyday task.",
-    tech: ["Claude", "JavaScript"],
-    soon: true,
-    live: "",
-    code: "",
-  },
 ];
 
 /* --------------------------------------------------------- */
