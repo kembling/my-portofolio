@@ -21,7 +21,7 @@ const PROJECTS = [
     title: "Fennel: online grocery store",
     description: "A South African online grocery store built in React. Browse 14 aisles, search and filter 78 products, fill a trolley with promo codes, and check out in three steps with delivery slots and simulated live tracking. Accounts, order history and rewards are saved in the browser.",
     tech: ["React", "Vite", "Tailwind CSS", "React Router", "Framer Motion", "Vitest"],
-    live: "",
+    live: "http://anydemo.shop/",
     code: "https://github.com/kembling/my-shop",
   },
   {
