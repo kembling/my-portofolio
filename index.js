@@ -28,7 +28,7 @@ const PROJECTS = [
     title: "Calorie tracker with AI meal lookup",
     description: "Log meals by quick add, by describing them in plain English, or with a photo. Gemini estimates the nutrition and you confirm it before it's saved. Daily goals, macros and a 90-day history chart.",
     tech: ["Next.js", "React", "TypeScript", "SQLite", "Gemini API"],
-    live: "https://calories.andrewkembo.site/",
+    live: "",
     code: "https://github.com/kembling/run",
   },
   {
