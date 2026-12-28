@@ -1,0 +1,50 @@
+/* Coaching page only. Fonts, colours and buttons come from ../style.css.
+   Phone layout first; wider screens are adjusted at the bottom. */
+
+.coach-intro { padding: 44px 0 56px; }
+.coach-intro .lede { margin-top: 20px; }
+.coach-intro .actions, #start .actions { margin-top: 28px; }
+
+.btn { min-height: 48px; justify-content: center; }
+.big.last { margin-bottom: 0; }
+.block-wide { grid-template-columns: 1fr; }
+.block-wide .label { position: static; }
+
+.cards { display: grid; gap: 16px; }
+.card {
+  display: flex; flex-direction: column;
+  padding: 24px 20px 20px; border: 1px solid var(--rule); border-radius: 4px;
+}
+.card h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.1; }
+.card p { margin-top: 10px; color: #3b3934; }
+.card .price { margin-block: 18px 20px; color: var(--ink); font-weight: 600; font-size: 18px; }
+.card .btn { margin-top: auto; padding-inline: 14px; }
+
+.steps { counter-reset: step; }
+.steps li {
+  counter-increment: step;
+  display: flex; align-items: baseline; gap: 20px;
+  padding: 16px 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 28px; line-height: 1.15;
+}
+.steps li:last-child { border-bottom: 1px solid var(--rule); }
+.steps li::before { content: counter(step); color: var(--blue); min-width: .6em; }
+
+.about { display: grid; gap: 28px; }
+.about img {
+  width: 100%; height: auto; aspect-ratio: 1 / 1;
+  object-fit: cover; object-position: 50% 12%; border-radius: 2px;
+}
+.about .big { margin-bottom: 16px; }
+
+@media (min-width: 561px) {
+  .about { grid-template-columns: minmax(200px, 300px) 1fr; gap: 40px; align-items: start; }
+  .about img { aspect-ratio: 4 / 5; }
+}
+@media (min-width: 861px) {
+  .coach-intro { padding: 88px 0 96px; }
+  .coach-intro h1 { max-width: 12em; }
+}
+@media (min-width: 1000px) {
+  .cards { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+}
